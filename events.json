@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "title": "Bullet for My Valentine",
+    "date": "2027-01-21",
+    "city": "Lisboa",
+    "venue": "Sagres Campo Pequeno",
+    "url": "https://www.primeartists.eu/bfmv-pendulum-2027/",
+    "bands": "Bullet for My Valentine; Pendulum; Dark Divine",
+    "genre": "Metalcore",
+    "time": "20:00",
+    "country": "PT",
+    "description": "A banda galesa regressa a Lisboa com Pendulum e Dark Divine. Abertura de portas às 19:00.",
+    "image_url": "",
+    "image_credit": "",
+    "image_authorized": 0,
+    "event_id": "",
+    "original_date": "",
+    "status": "scheduled"
+  }
+]
